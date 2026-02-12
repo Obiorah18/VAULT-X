@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VaultX Encrypted Vault</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<body>
+
+    
+<div class="card">
+    <div class="top-bar">
+        <a href="/logout" class="logout">Logout</a>
+    </div>
+    <h1>Encrypted File Vault</h1>
+    <p>All files are protected with encryption</p>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button>Upload & Encrypt</button>
+    </form>
+
+    <div class="vault-list">
+        {% for f in files %}
+            <a href="/download/{{ f }}">🔐 {{ f }}</a>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>

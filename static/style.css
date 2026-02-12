@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #0f2027, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e5e5e5;
+}
+
+/* Glass card */
+.card {
+    width: 420px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(0, 255, 200, 0.15);
+    text-align: center;
+}
+
+/* Headings */
+.card h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #00ffd5;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input[type="password"],
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.5);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #00ffd5, #00b3ff);
+    border: none;
+    border-radius: 8px;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(0,255,213,0.6);
+}
+
+/* QR image */
+.qr img {
+    width: 200px;
+    margin: 20px 0;
+    border-radius: 10px;
+    background: white;
+    padding: 10px;
+}
+
+/* Vault */
+.vault-list {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.vault-list a {
+    display: block;
+    padding: 10px;
+    margin-bottom: 8px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 6px;
+    text-decoration: none;
+    color: #00ffd5;
+    transition: 0.2s;
+}
+
+.vault-list a:hover {
+    background: rgba(0,255,213,0.2);
+}
+.top-bar {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.logout {
+    font-size: 13px;
+    color: #ff5c5c;
+    text-decoration: none;
+}
+
+.logout:hover {
+    text-decoration: underline;
+}
+

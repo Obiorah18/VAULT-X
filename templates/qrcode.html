@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VaultX OTP Verification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<body>
+
+<div class="card">
+    <h1>Multi-Factor Verification</h1>
+    <p>Scan QR code with your authenticator</p>
+
+    <div class="qr">
+        <img src="data:image/png;base64,{{ qr }}">
+    </div>
+
+    <form action="/verify" method="POST">
+        <input type="text" name="otp" placeholder="Enter 6-digit OTP" required>
+        <button>Verify Identity</button>
+    </form>
+</div>
+
+</body>
+</html>
+
